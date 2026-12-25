@@ -13,8 +13,8 @@ Designed and developed by **Vaibhav Gupta**.
 
 - **Developer**: Vaibhav Gupta
 - **Location**: Chhattisgarh, India
-- **GitHub**: [@VAIBHAVGUPTA2008](https://github.com/VAIBHAVGUPTA2008)
-- **LinkedIn**: [Vaibhav Gupta](https://www.linkedin.com/in/vaibhav-gupta-0819932b0/)
+- **GitHub**: [@vaibhavgupta2008](https://github.com/vaibhavgupta2008)
+- **LinkedIn**: [Vaibhav Gupta](https://www.linkedin.com/in/vaibhavgupta2008/)
 ---
 
 ## 🌟 Key Highlights & Features
